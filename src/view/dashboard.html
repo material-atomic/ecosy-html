@@ -1,0 +1,16 @@
+<h1 class="page-title">Overview</h1>
+
+<div class="stats-grid">
+    {{#each stats}}
+        {{include "stat_card" with "this"}}
+    {{/each}}
+</div>
+
+<div class="activity-section glass">
+    <h2 class="section-title">Recent Activity</h2>
+    <ul class="activity-list">
+        {{#each activities}}
+            {{include "recent_activity" with "this"}}
+        {{/each}}
+    </ul>
+</div>

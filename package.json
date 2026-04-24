@@ -1,0 +1,17 @@
+{
+  "name": "web-edge",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "wrangler": "^4.84.1"
+  },
+  "scripts": {
+    "dev": "wrangler dev"
+  },
+  "dependencies": {
+    "@ecosy/json": "^0.1.0",
+    "@ecosy/store": "^0.2.0"
+  }
+}
